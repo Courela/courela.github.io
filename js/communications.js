@@ -64,7 +64,9 @@ async function getMenus(restaurantId) {
 async function getMeals(restaurantId) {
 	let currentTime = new Date().getTime();
     let startTime = window.getMealsBackTo * 60 * 60 * 1000;
-	let url = window.apiURL + '/meals?restaurantId=' + restaurantId + '&startTime=' + (currentTime - startTime);
+    let getStartTime = currentTime - startTime;
+    console.log('Getting meals for restaurant ' + restaurantId + ' from ' + new Date(getStartTime).toISOString() + ' to ' + new Date(currentTime).toISOString());
+	let url = window.apiURL + '/meals?restaurantId=' + restaurantId + '&startTime=' + getStartTime;
 
     try {
         let res = await $.ajax({
