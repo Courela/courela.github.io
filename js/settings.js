@@ -1,5 +1,5 @@
 function setSettings() {
-	window.apiURL = 'https://api.waiterio.com/api/v3';
+	window.apiURL = 'http://localhost:3001/api/v3'; //'https://api.waiterio.com/api/v3';
 	window.descriptionSplit = true;               // split dishes based on their description
 	window.nullDescription = 'Geral';             // when no description, use this value
 	window.showStatuses = ["ORDERED", "COOKING", "READY", "SERVED", "CANCELLED" ];

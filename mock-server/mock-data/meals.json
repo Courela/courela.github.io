@@ -1,0 +1,88 @@
+[
+  {
+    "_id": "b02e09c071a0ee52702f0bc4",
+    "creationTime": 1796131491229,
+    "customers": 1,
+    "customersPaid": 0,
+    "itemstamps": {
+      "f951f0bc7973bc6935532340": {
+        "id": "f951f0bc7973bc6935532340",
+        "creationTime": 1796131493137,
+        "userId": "3e91b1b06e4744924069fc5c",
+        "status": "ORDERED",
+        "item": {
+          "id": "14c9414d773ea7bfdf614ffb",
+          "name": "Azeitonas",
+          "price": 1
+        },
+        "lastEditTime": 1796131528269,
+        "course": 0,
+        "extras": []
+      },
+      "972de15752ddf65edca90653": {
+        "id": "972de15752ddf65edca90653",
+        "creationTime": 1796131510300,
+        "userId": "3e91b1b06e4744924069fc5c",
+        "status": "ORDERED",
+        "item": {
+          "id": "f8f43ff494decf74f4affc00",
+          "name": "Agua 05L",
+          "price": 1
+        },
+        "lastEditTime": 1796131528269,
+        "course": 0,
+        "extras": []
+      },
+      "f92c36d36da02c1709669f48": {
+        "id": "f92c36d36da02c1709669f48",
+        "creationTime": 1796131513251,
+        "userId": "3e91b1b06e4744924069fc5c",
+        "status": "ORDERED",
+        "item": {
+          "id": "67ea0017983379256ea3bfd6",
+          "name": "Sopa",
+          "price": 2
+        },
+        "lastEditTime": 1796131528269,
+        "course": 0,
+        "extras": []
+      },
+      "79baf3ccd5ea1e98c3132550": {
+        "id": "79baf3ccd5ea1e98c3132550",
+        "creationTime": 1796131519210,
+        "userId": "3e91b1b06e4744924069fc5c",
+        "status": "ORDERED",
+        "item": {
+          "id": "665e1870cbc00e644925bf3a",
+          "name": "Arroz Branco",
+          "price": 2.5
+        },
+        "lastEditTime": 1796131528269,
+        "course": 0,
+        "extras": []
+      },
+      "7fcb9f84b7e4376f944b6b39": {
+        "id": "7fcb9f84b7e4376f944b6b39",
+        "creationTime": 1796131522084,
+        "userId": "3e91b1b06e4744924069fc5c",
+        "status": "ORDERED",
+        "item": {
+          "id": "f0300676cdf6ad748b5a4482",
+          "name": "Arroz Doce",
+          "price": 2
+        },
+        "lastEditTime": 1796131528269,
+        "course": 0,
+        "extras": []
+      }
+    },
+    "lastEditTime": 1796131491229,
+    "restaurantId": "849a57f8d3c3d456922e4207",
+    "service": "TABLE",
+    "shortId": "EYbt",
+    "table": null,
+    "usersIds": [
+      "3e91b1b06e4744924069fc5c"
+    ]
+  }
+]

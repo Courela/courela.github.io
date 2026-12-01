@@ -1,0 +1,47 @@
+{
+  "user": {
+    "_id": "3e91b1b06e4744924069fc5c",
+    "country": "PT",
+    "creationTime": 1735216564549,
+    "email": "courela@gmail.com",
+    "firstName": "Nuno",
+    "language": "pt",
+    "lastEditTime": 1789290928120,
+    "lastName": "Courela",
+    "settings": {
+      "showTips": "NEVER",
+      "showSuggestions": true,
+      "ratedAndroidApp": false,
+      "sortOrdersBy": "TABLE_NAME",
+      "showOnlyMyOrders": false,
+      "hidePaidOrders": true,
+      "hideOrdersAutomatically": "AT_6AM",
+      "ordersLayout": "MULTI_COLUMN_VIEW",
+      "rateAndroidAppDialogShowLastTime": 1789290928119
+    },
+    "phone": "916749874",
+    "avatarUrl": null
+  },
+  "device": {
+    "_id": "51f6a9113758960f3a9ee701",
+    "networkAdapters": [],
+    "browser": true,
+    "os": "Windows",
+    "size": "desktop"
+  },
+  "roles": [
+    {
+      "_id": "1bcb415899c77eb13c51575e",
+      "creationTime": 1735216560514,
+      "lastEditTime": 1735216560514,
+      "restaurantId": "849a57f8d3c3d456922e4207",
+      "restaurantName": "Restaurant Nuno",
+      "type": "ADMIN",
+      "userId": "3e91b1b06e4744924069fc5c"
+    }
+  ],
+  "waiterioToken": "mock-waiterio-token",
+  "waiterioTokenExpireTime": 1798754630511,
+  "userHasPassword": true,
+  "userHasPin": true
+}

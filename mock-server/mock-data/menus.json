@@ -1,0 +1,526 @@
+[
+    {
+        "_id": "634a8772622f00633d787eea",
+        "categories": [
+            {
+                "id": "c78f0d43337948c00b5593c8",
+                "name": "Entrada",
+                "creationTime": 1781549024764,
+                "lastEditTime": 1788539531760,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "14c9414d773ea7bfdf614ffb",
+                        "name": "Azeitonas",
+                        "price": 1,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1782035323751,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "0bc0886fb214b8b4a73ce80f",
+                        "name": "Cesto Pao",
+                        "price": 1.5,
+                        "creationTime": 1781549024765,
+                        "lastEditTime": 1781549024765,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "5305593c6bfbb4fb0beb84ae",
+                        "name": "Manteiga",
+                        "price": 0.5,
+                        "creationTime": 1781549024765,
+                        "lastEditTime": 1781549024765,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "53e4b56668ae28ce340db1ee",
+                        "name": "Queijo Seco",
+                        "price": 2.5,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1788723033547,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    }
+                ]
+            },
+            {
+                "id": "5d3d52849a8740971f56d114",
+                "name": "Bebidas",
+                "creationTime": 1781549024769,
+                "lastEditTime": 1788539547376,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "f8f43ff494decf74f4affc00",
+                        "name": "Agua 05L",
+                        "price": 1,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549110097,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "558f4e5118c46512b440eb4d",
+                        "name": "Agua das Pedras",
+                        "price": 1.5,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1788725875147,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "109ef4e28d2f922a9dd5b3fa",
+                        "name": "Coca-Cola",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "2c7331e7b3e797a2abdf0bf5",
+                        "name": "Coca-Cola ZERO",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "802991345168d84c97960abf",
+                        "name": "Sumol LARANJA",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781627865395,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "d951a744792418cd01dd99be",
+                        "creationTime": 1781627783290,
+                        "lastEditTime": 1781627859166,
+                        "price": "2",
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null,
+                        "name": "Sumol ANANAS"
+                    },
+                    {
+                        "id": "f2a52cc055c1c87365991df7",
+                        "name": "7Up",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "a039481779aa34bc59d1c505",
+                        "name": "Ice Tea LIMAO",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "7d40b028b3c49c1abe4e6c59",
+                        "name": "Ice Tea PESSEGO",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "66699ee4a47c8df65e8dc42c",
+                        "name": "Ice Tea MANGA",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "a9a1bfa1e81cb0fd097fbfe4",
+                        "name": "Imperial",
+                        "price": 1.5,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "cb9c539d41e5d687f829efc5",
+                        "name": "Jarro Imperial",
+                        "price": 7,
+                        "creationTime": 1781549024770,
+                        "lastEditTime": 1781549024770,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "39837b0187048181181d2a04",
+                        "name": "Sidra",
+                        "price": 1.5,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "3a1b73ca58114ca34921f6e8",
+                        "name": "Sangria",
+                        "price": 2,
+                        "creationTime": 1781549024770,
+                        "lastEditTime": 1781549024770,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "ae9e9f5d2eddcff6316193b2",
+                        "name": "Jarro de Sangria",
+                        "price": 9,
+                        "creationTime": 1781549024770,
+                        "lastEditTime": 1781549024770,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "ec0e8da2f7ca87593fd798c3",
+                        "name": "Copo de Vinho Branco",
+                        "price": 1,
+                        "creationTime": 1781549024770,
+                        "lastEditTime": 1782040253597,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "114fc82c190f504088fd54fd",
+                        "name": "1/2 Jarro de Vinho Branco",
+                        "price": 3,
+                        "creationTime": 1781549024770,
+                        "lastEditTime": 1782040259862,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "4dcdecc1883ad7d6e6a478ca",
+                        "name": "Jarro Vinho Branco",
+                        "price": 5,
+                        "creationTime": 1781549024771,
+                        "lastEditTime": 1782040264983,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "cafa32ef30e8867bbe99946c",
+                        "name": "Copo de Vinho Tinto",
+                        "price": 1,
+                        "creationTime": 1781549024771,
+                        "lastEditTime": 1781549024771,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "698f0ca85836ac57e988fe87",
+                        "name": "1/2 Jarro de Vinho Tinto",
+                        "price": 3,
+                        "creationTime": 1781549024771,
+                        "lastEditTime": 1781549024771,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "468abcd3daf6f926e9427826",
+                        "name": "Jarro Vinho Tinto",
+                        "price": 5,
+                        "creationTime": 1781549024771,
+                        "lastEditTime": 1781549024771,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    }
+                ]
+            },
+            {
+                "id": "8cd33e1e289f4fe234e6696c",
+                "name": "Pratos do Dia",
+                "creationTime": 1781549024766,
+                "lastEditTime": 1788627825005,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "67ea0017983379256ea3bfd6",
+                        "name": "Sopa",
+                        "price": 2,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1781549024766,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "e057fd47c2333c8a07a88fa8",
+                        "name": "Bacalhau com Natas",
+                        "price": 12,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1788712910994,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": false,
+                        "description": null
+                    },
+                    {
+                        "id": "6497afcc17d5eeefa0721451",
+                        "name": "Bifinhos com Cogumelos",
+                        "price": 12,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1788724721838,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "77bafacb89366e3426e846b8",
+                        "creationTime": 1788627777216,
+                        "lastEditTime": 1788627844276,
+                        "price": "12",
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null,
+                        "name": "Carne as Merces"
+                    },
+                    {
+                        "id": "de197dbbc99625dbadb5942d",
+                        "name": "Favas com Entrecosto",
+                        "price": 12,
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1788725449005,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "099d338e34e8d67f3e0fc793",
+                        "name": "Ovos Escalfados",
+                        "price": "10",
+                        "creationTime": 1781549024766,
+                        "lastEditTime": 1788539326965,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    }
+                ]
+            },
+            {
+                "id": "14aa5c23b67086a28a51fce8",
+                "name": "Grelhados",
+                "creationTime": 1781549024767,
+                "lastEditTime": 1781549024767,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "90bd2c712b2c479c2f62ae2e",
+                        "name": "Bacalhau Assado",
+                        "price": "17",
+                        "creationTime": 1781549024767,
+                        "lastEditTime": 1788725425196,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "875712712440bf9fa36ecdc2",
+                        "name": "Lagartinhos",
+                        "price": 12,
+                        "creationTime": 1781549024767,
+                        "lastEditTime": 1788724655126,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": false,
+                        "description": null
+                    }
+                ]
+            },
+            {
+                "id": "ae65f3fcae66b59b312410d2",
+                "name": "Acompanhamentos",
+                "creationTime": 1781549024768,
+                "lastEditTime": 1788539583525,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "665e1870cbc00e644925bf3a",
+                        "name": "Arroz Branco",
+                        "price": 2.5,
+                        "creationTime": 1781549024768,
+                        "lastEditTime": 1781549024768,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "f8907c03137233e30e61f20b",
+                        "name": "Batata Frita",
+                        "price": 3,
+                        "creationTime": 1781549024768,
+                        "lastEditTime": 1781549024768,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "3f865110dd01188a1aae677d",
+                        "name": "Salada",
+                        "price": 2,
+                        "creationTime": 1781549024768,
+                        "lastEditTime": 1788539381980,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    }
+                ]
+            },
+            {
+                "id": "885fc30032ef7a9d8227549e",
+                "name": "Sobremesas",
+                "creationTime": 1781549024768,
+                "lastEditTime": 1788539611708,
+                "extras": [],
+                "items": [
+                    {
+                        "id": "f0300676cdf6ad748b5a4482",
+                        "name": "Arroz Doce",
+                        "price": 2,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781894352214,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "ab32609cd3e136f5c6571517",
+                        "name": "Bolo Chocolate",
+                        "price": 3,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "987f6272b57c00827889363d",
+                        "name": "Cheesecake",
+                        "price": 3,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1788725573729,
+                        "extras": [],
+                        "available": false,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "a435cefa0fc4e8cccd91725c",
+                        "name": "Melao",
+                        "price": 2.5,
+                        "creationTime": 1781549024768,
+                        "lastEditTime": 1781549024768,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    },
+                    {
+                        "id": "5bb22af772760deb2cb1829a",
+                        "name": "Torta de Claras",
+                        "price": 3,
+                        "creationTime": 1781549024769,
+                        "lastEditTime": 1781549024769,
+                        "extras": [],
+                        "available": true,
+                        "visibleToCustomers": true,
+                        "description": null
+                    }
+                ]
+            }
+        ],
+        "creationTime": 1735216560514,
+        "currency": "EUR",
+        "imports": [],
+        "lastEditTime": 1781895866912,
+        "photos": [],
+        "restaurantId": "849a57f8d3c3d456922e4207",
+        "uncategorized": {
+            "id": "uncategorized",
+            "name": "uncategorized",
+            "creationTime": 1735216560514,
+            "lastEditTime": 1735216560514,
+            "extras": [],
+            "items": []
+        }
+    }
+]
