@@ -73,7 +73,7 @@ async function authenticate(url, data) {
 		
 		// displayAll(true);
 		
-		let token = res.waiterioToken;
+		let token = btoa(res.waiterioToken);
 		
 		sessionStorage.setItem("userId", res.user._id);
 		sessionStorage.setItem("restaurantId", res.roles[0].restaurantId);
